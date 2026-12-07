@@ -1,6 +1,6 @@
 # Tugas Aplikasi Android Studio - Aplikasi Kasir
 
-Aplikasi Kasir sederhana yang dibuat menggunakan Android Studio dan Java/Kotlin untuk memenuhi tugas mata kuliah Pemrograman Objek.
+Aplikasi Kasir sederhana yang dibuat menggunakan Android Studio dan Java/Kotlin untuk memenuhi tugas mata kuliah Pemrograman Bergerak(IF702).
 
 ## Fitur
 - Menambah daftar barang / menu
